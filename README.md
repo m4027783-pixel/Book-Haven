@@ -1,29 +1,49 @@
-# Book Haven – Online Book Store
+# 📚 Book Haven – Online Book Store
 
-## Folder structure
-- `index.html` – homepage
-- `book.html` – book catalogue
-- `orderbook.html` – order form
-- `css/` – page stylesheets
-- `js/script.js` – reserved for future JavaScript
-- `images/` – save your image files here
+A simple and responsive online book store website built using HTML, CSS, and JavaScript.
 
-## Images to add tomorrow
-Save the image files inside the `images` folder using these exact names:
-- library.jpg
-- cpp.jpg
-- python.jpg
-- HTML.jpg
-- english.jpg
-- c.jpg
-- java.jpg
-- biology.jpg
-- physics.jpg
-- chemistry.jpg
-- statistics.jpg
-- accountant.jpg
+## 🌐 Live Demo
+https://m4027783-pixel.github.io/Book-Haven/
 
-Keep filename capitalization exactly the same (especially `HTML.jpg`).
+## ✨ Features
+- Home page with attractive layout
+- Book categories and featured books
+- Best-selling books section
+- Book ordering page
+- Add to Cart functionality
+- Cart count saved using LocalStorage
+- Customer reviews and newsletter section
 
-## Important
-This is an organized starter package with image paths already written. The original full page code/design from the earlier messages has not been copied verbatim into this package; replace the starter page contents with your final approved source when merging the original code.
+## 🛠️ Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+- LocalStorage
+
+## 📂 Project Structure
+```text
+Book-Haven/
+├── index.html
+├── book.html
+├── orderbook.html
+├── css/
+│   └── stylebook.css
+├── js/
+│   └── script.js
+├── images/
+└── README.md
+```
+
+## 🚀 Run Locally
+1. Clone this repository:
+   `git clone https://github.com/m4027783-pixel/Book-Haven.git`
+2. Open the project folder.
+3. Open `index.html` in your browser or use VS Code Live Server.
+
+## 👨‍💻 Author
+Mohammad Sameer
+
+GitHub: https://github.com/m4027783-pixel
+
+## 📌 Note
+This project is a frontend demonstration. Order confirmation is currently a demo and is not connected to a backend or database.
