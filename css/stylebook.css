@@ -1,0 +1,475 @@
+/* =========================
+   GENERAL
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f1e8;
+    color: black;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    background: linear-gradient(135deg, #3e2723, #6d4c41);
+    color: white;
+    padding: 25px 40px;
+}
+
+header h1 {
+    margin: 0 0 20px;
+    font-size: 42px;
+    letter-spacing: 1px;
+}
+
+header nav {
+    margin-bottom: 20px;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+header nav a:hover {
+    color: #ffd180;
+}
+
+header label {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+header input[type="text"] {
+    width: 250px;
+    padding: 10px 15px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 20px;
+    outline: none;
+}
+
+
+/* =========================
+   MAIN
+========================= */
+
+main {
+    width: 92%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+section {
+    padding: 35px 10px;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background-color: #d6c8b8;
+}
+
+
+/* =========================
+   HEADINGS
+========================= */
+
+section h2 {
+    color: #4e342e;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+section p {
+    font-size: 17px;
+}
+
+
+/* =========================
+   HOME / HERO
+========================= */
+
+section:first-child {
+    text-align: center;
+}
+
+section:first-child h2 {
+    font-size: 38px;
+    color: #3e2723;
+}
+
+section:first-child p {
+    color: #795548;
+    font-size: 20px;
+}
+
+blockquote {
+    color: #6d4c41;
+    font-style: italic;
+    font-size: 18px;
+}
+
+section:first-child img {
+    width: 100%;
+    max-width: 1100px;
+    height: 460px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+    margin-top: 20px;
+}
+
+
+/* =========================
+   LINKS / BUTTONS
+========================= */
+
+a {
+    color: #5d4037;
+}
+
+a:hover {
+    color: #8d6e63;
+}
+
+button {
+    background-color: #6d4c41;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #3e2723;
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   CATEGORIES
+========================= */
+
+section table {
+    border-collapse: collapse;
+}
+
+section:nth-of-type(2) table {
+    margin: auto;
+}
+
+section:nth-of-type(2) th {
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #e0d5c8;
+    font-size: 18px;
+    color: #4e342e;
+    transition: 0.3s;
+}
+
+section:nth-of-type(2) th:hover {
+    background-color: #efebe9;
+    transform: scale(1.03);
+}
+
+
+/* =========================
+   FEATURED BOOK
+========================= */
+
+section img {
+    object-fit: cover;
+}
+
+section table img {
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+section h5 {
+    font-size: 20px;
+    margin: 10px;
+    color: #3e2723;
+}
+
+
+/* =========================
+   BEST SELLERS
+========================= */
+
+figure {
+    background-color: white;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+figure:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+figure img {
+    border-radius: 5px;
+}
+
+figcaption {
+    font-weight: bold;
+    margin-top: 5px;
+    color: #4e342e;
+}
+
+
+/* =========================
+   BOOK TABLE
+========================= */
+
+section table th {
+    padding: 15px;
+}
+
+section table tr:first-child th {
+    background-color: #5d4037;
+    color: white;
+}
+
+section table tr:not(:first-child) th {
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+}
+
+section table tr:not(:first-child):hover th {
+    background-color: #f0e8df;
+}
+
+
+/* =========================
+   SPECIAL OFFERS
+========================= */
+
+mark {
+    display: inline-block;
+    background-color: #ffd54f;
+    color: #3e2723;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+strong {
+    display: block;
+    margin: 15px 0;
+    font-size: 20px;
+    color: #5d4037;
+}
+
+
+/* =========================
+   ORDER SECTION
+========================= */
+
+section a button {
+    padding: 13px 30px;
+    font-size: 18px;
+}
+
+
+/* =========================
+   CUSTOMER REVIEWS
+========================= */
+
+blockquote {
+    background-color: white;
+    padding: 18px 25px;
+    border-left: 5px solid #6d4c41;
+    border-radius: 8px;
+    max-width: 700px;
+    margin: 20px auto 5px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+section p {
+    color: #555;
+}
+
+
+/* =========================
+   NEWSLETTER
+========================= */
+
+input[type="email"] {
+    padding: 11px 15px;
+    width: 280px;
+    border: 1px solid #c9bdb0;
+    border-radius: 5px;
+    outline: none;
+}
+
+input[type="email"]:focus {
+    border-color: #6d4c41;
+}
+
+input[type="submit"] {
+    padding: 11px 22px;
+    margin-left: 5px;
+    border: none;
+    background-color: #6d4c41;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+input[type="submit"]:hover {
+    background-color: #3e2723;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #2d211e;
+    color: white;
+    margin-top: 30px;
+    padding: 35px 20px;
+}
+
+footer h2 {
+    color: white;
+}
+
+footer nav a {
+    color: #ddd;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer nav a:hover {
+    color: #ffd180;
+}
+
+footer p {
+    color: #bbb;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    header nav a {
+        font-size: 14px;
+    }
+
+    header input[type="text"] {
+        width: 100%;
+        margin: 10px 0 0;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    section:first-child img {
+        height: 300px;
+    }
+
+    section table {
+        width: 100%;
+    }
+
+    section table th,
+    section table td {
+        padding: 8px;
+    }
+
+    figure {
+        margin: 5px;
+    }
+
+    figure img {
+        width: 110px;
+        height: 160px;
+    }
+
+    input[type="email"] {
+        width: 70%;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    header nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    section h2 {
+        font-size: 24px;
+    }
+
+    section:first-child img {
+        height: 220px;
+    }
+
+    figure img {
+        width: 90px;
+        height: 130px;
+    }
+
+    input[type="email"] {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    input[type="submit"] {
+        margin-left: 0;
+    }
+}

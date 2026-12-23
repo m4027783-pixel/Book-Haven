@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Book Store</title>
+    <link rel="stylesheet" href="css/stylebook.css">
+</head>
+
+<body>
+
+    <header>
+        <h1 align="center">📚Book Haven</h1>
+
+        <nav align="center">
+            <a href="#home">Home &nbsp;|&nbsp;</a>
+            <a href="book.html">Books &nbsp;|&nbsp;</a>
+            <a href="#category">Categories &nbsp;|&nbsp;</a>
+            <a href="#offer">Offers &nbsp;|&nbsp;</a>
+            <a href="#about">About &nbsp;|&nbsp;</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <label align="right">🔍Search Book:</label>
+        <input type="text">
+    </header>
+
+    <hr>
+
+    <main>
+
+        <!-- HOME SECTION -->
+        <section id="home">
+            <h2 align="center">Welcome to Book Haven</h2>
+            <br>
+            <p align="center">Discover • Read • Learn • Grow</p>
+            <br>
+
+            <blockquote align="center">
+                "Books open new worlds."
+            </blockquote>
+
+            <p align="center">
+                <a href="book.html">Explore Books</a>
+            </p>
+
+            <img src="images/library.jpg" width="1100px" height="460px">
+            <hr>
+        </section>
+
+        <!-- CATEGORY SECTION -->
+        <section id="category">
+            <h2 align="center">📚CATEGORIES</h2>
+
+            <table width="100%">
+                <tr>
+                    <th>📖Programming</th>
+                    <th>📕Fiction</th>
+                    <th>📘History</th>
+                </tr>
+                <tr>
+                    <th>📗Science</th>
+                    <th>📙Business</th>
+                    <th>📓Self Help</th>
+                </tr>
+            </table>
+
+            <hr>
+            <br>
+        </section>
+
+        <!-- FEATURED BOOK -->
+        <section>
+            <h2 align="center">⭐FEATURED BOOK</h2>
+
+            <table width="100%">
+                <tr>
+                    <td align="center">
+                        <img src="images/cpp.jpg" width="150px" height="200px">
+                    </td>
+
+                    <td align="center">
+                        <h5>C++ Programming</h5>
+                        <p>Author: Bjarne</p>
+                        <p>Rs.399</p>
+                        <p>⭐⭐⭐⭐⭐</p>
+                    </td>
+                </tr>
+            </table>
+
+            <hr>
+        </section>
+
+        <!-- BEST SELLERS -->
+        <section>
+            <h2 align="center">⭐BEST SELLERS</h2>
+
+            <table align="center">
+                <tr>
+                    <td align="center">
+                        <figure>
+                            <img src="images/cpp.jpg" width="150px" height="200px">
+                            <figcaption>C++</figcaption>
+                            <figcaption>Rs.399</figcaption>
+                            <p><a href="orderbook.html"><button>Buy Now</button></a></p>
+                        </figure>
+                    </td>
+
+                    <td align="center">
+                        <figure>
+                            <img src="images/python.jpg" width="150px" height="200px">
+                            <figcaption>Python</figcaption>
+                            <figcaption>Rs.429</figcaption>
+                            <p><a href="orderbook.html"><button>Buy Now</button></a></p>
+                        </figure>
+                    </td>
+
+                    <td align="center">
+                        <figure>
+                            <img src="images/HTML.jpg" width="150px" height="200px">
+                            <figcaption>HTML and CSS</figcaption>
+                            <figcaption>Rs.299</figcaption>
+                            <p><a href="orderbook.html"><button>Buy Now</button></a></p>
+                        </figure>
+                    </td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- BOOK DETAILS -->
+        <section align="center">
+            <hr>
+
+            <table width="100%">
+                <tr>
+                    <th>Book Name</th>
+                    <th>Author Name</th>
+                    <th>Categories</th>
+                    <th>Price</th>
+                </tr>
+
+                <tr>
+                    <th>C++ Basics</th>
+                    <th>Bjarne</th>
+                    <th>Programming</th>
+                    <th>Rs.399</th>
+                </tr>
+
+                <tr>
+                    <th>Python</th>
+                    <th>Mark</th>
+                    <th>Programming</th>
+                    <th>Rs.449</th>
+                </tr>
+
+                <tr>
+                    <th>HTML and CSS</th>
+                    <th>John Duckett</th>
+                    <th>Web</th>
+                    <th>Rs.299</th>
+                </tr>
+
+                <tr>
+                    <th>Atomic Habits</th>
+                    <th>James Clear</th>
+                    <th>Self Help</th>
+                    <th>Rs.499</th>
+                </tr>
+
+                <tr>
+                    <th>C</th>
+                    <th>Dennis Ritchie</th>
+                    <th>Programming</th>
+                    <th>Rs.599</th>
+                </tr>
+
+                <tr>
+                    <th>Professional Communication</th>
+                    <th>Dale Carnegie</th>
+                    <th>English</th>
+                    <th>Rs.469</th>
+                </tr>
+
+                <tr>
+                    <th>JAVA</th>
+                    <th>Herbert Schildt</th>
+                    <th>Programming</th>
+                    <th>Rs.699</th>
+                </tr>
+            </table>
+
+            <hr>
+        </section>
+
+        <!-- OFFERS -->
+        <section id="offer">
+            <h2 align="center">🎉SPECIAL OFFERS</h2>
+
+            <p align="center">
+                <mark>GET 20% OFF</mark>
+                <br>
+                <strong>On your First Order!</strong>
+                <br>
+                <button>Claim Offer</button>
+            </p>
+
+            <hr>
+        </section>
+
+        <!-- ORDER BOOK -->
+        <section>
+            <h2 align="center">🛒ORDER BOOK</h2>
+
+            <p align="center">
+                <button class="add-cart" onclick="addToCart()">
+                    Add to Cart
+                </button>
+            </p>
+
+            <p align="center">
+                <a href="orderbook.html">
+                    <button>Order Now</button>
+                </a>
+            </p>
+
+            <br>
+            <hr>
+        </section>
+
+        <!-- CUSTOMER SERVICE -->
+        <section>
+            <h2 align="center">CUSTOMER SERVICE</h2>
+
+            <blockquote align="center">
+                ⭐⭐⭐⭐⭐ "Great collection of programming books!"
+            </blockquote>
+
+            <p align="center">-Student</p>
+
+            <blockquote align="center">
+                ⭐⭐⭐ "Easy to find and order books."
+            </blockquote>
+
+            <p align="center">Reader</p>
+        </section>
+
+        <hr>
+
+        <!-- ABOUT -->
+        <section id="about">
+            <h2 align="center">📖ABOUT US</h2>
+
+            <p align="center">Your one-stop destination for books.</p>
+            <p align="center">Read more. Learn more. Grow with books.</p>
+
+            <hr>
+        </section>
+
+        <!-- NEWSLETTER -->
+        <section>
+            <h2 align="center">📧NEWSLETTER</h2>
+
+            <p align="center">
+                Get updates about new books and offers
+            </p>
+
+            <p align="center">
+                <label>Email:</label>
+                <input type="email" name="email">
+                <input type="submit" name="submit">
+            </p>
+
+            <hr>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+        <h2 align="center">FOOTER</h2>
+
+        <nav align="center">
+            <a href="#home">📚 Book Haven &nbsp;|&nbsp;</a>
+            <a href="#home">Home &nbsp;|&nbsp;</a>
+            <a href="book.html">Books &nbsp;|&nbsp;</a>
+            <a href="#contact">Contacts</a>
+        </nav>
+
+        <br><br>
+
+        <p align="center">© 2026 Book Haven</p>
+        <p align="center">All Rights Reserved</p>
+    </footer>
+
+    <!-- JAVASCRIPT FILE -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
