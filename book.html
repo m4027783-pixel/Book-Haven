@@ -1,239 +1,207 @@
-<!DOCTYPE html>
-<html>
 
+<!DOCTYPE html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Books - Book Haven</title>
 
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial, sans-serif;
-            background-color: #f5efe6;
+            background: #f5efe6;
             margin: 0;
-            padding: 30px;
+            padding: 25px;
         }
 
-        table {
-            width: 90%;
-            margin: auto;
-            border-spacing: 25px;
-        }
-
-        td {
-            background-color: white;
-            padding: 20px;
-            border-radius: 15px;
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+        header {
             text-align: center;
-            transition: 0.3s;
+            color: #4e342e;
+            margin-bottom: 35px;
         }
 
-        td:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        .cart-box {
+            position: fixed;
+            top: 15px;
+            right: 20px;
+            background: #795548;
+            padding: 12px 18px;
+            border-radius: 20px;
+            z-index: 10;
         }
 
-        figure {
-            margin: 0;
+        .cart-box a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
         }
 
-        img {
+        .book-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .book-card {
+            background: white;
+            padding: 22px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,.12);
+            transition: .3s;
+        }
+
+        .book-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .book-card img {
             width: 160px;
             height: 220px;
             object-fit: cover;
             border-radius: 8px;
-            transition: 0.3s;
         }
 
-        img:hover {
-            transform: scale(1.05);
-        }
-
-        figcaption {
-            font-size: 18px;
-            font-weight: bold;
+        .book-card h3 {
             color: #4e342e;
-            margin-top: 12px;
+        }
+
+        .price {
+            font-weight: bold;
+            font-size: 18px;
         }
 
         button {
-            background-color: #795548;
-            color: white;
+            padding: 10px 15px;
+            margin: 5px;
             border: none;
-            padding: 10px 22px;
-            margin-top: 15px;
             border-radius: 7px;
-            font-size: 15px;
-            font-weight: bold;
+            color: white;
+            background: #795548;
             cursor: pointer;
         }
 
         button:hover {
-            background-color: #5d4037;
-            transform: scale(1.05);
+            background: #4e342e;
         }
 
-        /* Mobile */
-        @media (max-width: 700px) {
-            table,
-            tr,
-            td {
-                display: block;
-                width: auto;
-            }
-
-            table {
-                width: 100%;
-            }
-
-            td {
-                margin-bottom: 25px;
+        @media(max-width: 750px) {
+            .book-container {
+                grid-template-columns: repeat(2, 1fr);
             }
         }
-        /* Add to Cart Feature */
 
-.cart-box {
-    position: fixed;
-    top: 20px;
-    right: 25px;
-    background-color: #795548;
-    color: white;
-    padding: 10px 18px;
-    border-radius: 20px;
-    font-weight: bold;
-    z-index: 1000;
-}
-
-.add-cart {
-    background-color: #4e342e;
-    color: white;
-    border: none;
-    padding: 10px 18px;
-    margin-top: 8px;
-    border-radius: 7px;
-    font-size: 14px;
-    cursor: pointer;
-}
-
-.add-cart:hover {
-    background-color: #795548;
-    transform: scale(1.05);
-}
+        @media(max-width: 500px) {
+            .book-container {
+                grid-template-columns: 1fr;
+            }
+        }
     </style>
-
 </head>
 
 <body>
+
     <div class="cart-box">
-    🛒 Cart: <span id="cartCount">0</span>
-</div>
+        <a href="cart.html">
+            🛒 Cart (<span id="cartCount">0</span>)
+        </a>
+    </div>
 
-    <table>
+    <header>
+        <h1>📚 Book Haven</h1>
+        <p>Discover Your Next Favourite Book</p>
+    </header>
 
-        <tr>
+    <main class="book-container">
 
-            <td>
-                <figure>
-                    <img src="images/english.jpg">
-                    <figcaption>Professional Communication</figcaption>
-                    <figcaption>Rs.469</figcaption>
-                   <p><a href="orderbook.html"><button>Buy Now</button></a></p>
-                </figure>
-            </td>
+        <div class="book-card">
+            <img src="images/english.jpg" alt="Professional Communication">
+            <h3>Professional Communication</h3>
+            <p class="price">Rs.469</p>
+            <button onclick="addToCart('Professional Communication',469)">Add to Cart</button>
+            <button onclick="buyNow('Professional Communication',469)">Buy Now</button>
+        </div>
 
-            <td>
-                <figure>
-                    <img src="images/c.jpg">
-                    <figcaption>C</figcaption>
-                    <figcaption>Rs.599</figcaption>
-                    <p><a href="orderbook.html"><button>Buy Now</button></a></p>
+        <div class="book-card">
+            <img src="images/c.jpg" alt="C">
+            <h3>C Programming</h3>
+            <p class="price">Rs.599</p>
+            <button onclick="addToCart('C Programming',599)">Add to Cart</button>
+            <button onclick="buyNow('C Programming',599)">Buy Now</button>
+        </div>
 
-                </figure>
-            </td>
+        <div class="book-card">
+            <img src="images/java.jpg" alt="Java">
+            <h3>Java</h3>
+            <p class="price">Rs.699</p>
+            <button onclick="addToCart('Java',699)">Add to Cart</button>
+            <button onclick="buyNow('Java',699)">Buy Now</button>
+        </div>
 
-            <td>
-                <figure>
-                    <img src="images/java.jpg">
-                    <figcaption>JAVA</figcaption>
-                    <figcaption>Rs.699</figcaption>                   
-                    <p><a href="orderbook.html"><button>Buy Now</button></a></p>
-                </figure>
-            </td>
+        <div class="book-card">
+            <img src="images/biology.jpg" alt="Biology">
+            <h3>Biology</h3>
+            <p class="price">Rs.269</p>
+            <button onclick="addToCart('Biology',269)">Add to Cart</button>
+            <button onclick="buyNow('Biology',269)">Buy Now</button>
+        </div>
 
-        </tr>
+        <div class="book-card">
+            <img src="images/physics.jpg" alt="Physics">
+            <h3>Physics</h3>
+            <p class="price">Rs.359</p>
+            <button onclick="addToCart('Physics',359)">Add to Cart</button>
+            <button onclick="buyNow('Physics',359)">Buy Now</button>
+        </div>
 
-        <tr>
+        <div class="book-card">
+            <img src="images/chemistry.jpg" alt="Chemistry">
+            <h3>Chemistry</h3>
+            <p class="price">Rs.199</p>
+            <button onclick="addToCart('Chemistry',199)">Add to Cart</button>
+            <button onclick="buyNow('Chemistry',199)">Buy Now</button>
+        </div>
 
-            <td>
-                <figure>
-                    <img src="images/biology.jpg">
-                    <figcaption>Biology</figcaption>
-                    <figcaption>Rs.269</figcaption>                   
-                    <p><a href="orderbook.html"><button>Buy Now</button></a></p>
+        <div class="book-card">
+            <img src="images/cpp.jpg" alt="C++">
+            <h3>C++</h3>
+            <p class="price">Rs.399</p>
+            <button onclick="addToCart('C++',399)">Add to Cart</button>
+            <button onclick="buyNow('C++',399)">Buy Now</button>
+        </div>
 
-                </figure>
-            </td>
+        <div class="book-card">
+            <img src="images/python.jpg" alt="Python">
+            <h3>Python</h3>
+            <p class="price">Rs.449</p>
+            <button onclick="addToCart('Python',449)">Add to Cart</button>
+            <button onclick="buyNow('Python',449)">Buy Now</button>
+        </div>
 
-            <td>
-                <figure>
-                    <img src="images/physics.jpg">
-                    <figcaption>Physics</figcaption>
-                    <figcaption>Rs.359</figcaption>                   
-                    <p><a href="orderbook.html"><button>Buy Now</button></a></p>
-                </figure>
-            </td>
+        <div class="book-card">
+            <img src="images/statistics.jpg" alt="Statistics">
+            <h3>Statistics</h3>
+            <p class="price">Rs.569</p>
+            <button onclick="addToCart('Statistics',569)">Add to Cart</button>
+            <button onclick="buyNow('Statistics',569)">Buy Now</button>
+        </div>
 
-            <td>
-                <figure>
-                    <img src="images/chemistry.jpg">
-                    <figcaption>Chemistry</figcaption>
-                    <figcaption>Rs.199</figcaption>         
-                    <p><a href="orderbook.html"><button>Buy Now</button></a></p>
+        <div class="book-card">
+            <img src="images/accountant.jpg" alt="Accountant">
+            <h3>Accountant</h3>
+            <p class="price">Rs.799</p>
+            <button onclick="addToCart('Accountant',799)">Add to Cart</button>
+            <button onclick="buyNow('Accountant',799)">Buy Now</button>
+        </div>
 
-                </figure>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <figure>
-                    <img src="images/cpp.jpg">
-                    <figcaption>C++</figcaption>
-                    <figcaption>Rs.399</figcaption>         
-                    <p><a href="orderbook.html"><button>Buy Now</button></a></p>
+    </main>
 
-                </figure>
-            </td><td>
-                <figure>
-                    <img src="images/python.jpg">
-                    <figcaption>Python</figcaption>
-                    <figcaption>Rs.449</figcaption>         
-                    <p><a href="orderbook.html"><button>Buy Now</button></a></p>
-
-                </figure>
-            </td><td>
-                <figure>
-                    <img src="images/statistics.jpg">
-                    <figcaption>statistics</figcaption>
-                    <figcaption>Rs.569</figcaption>         
-                    <p><a href="orderbook.html"><button>Buy Now</button></a></p>
-
-                </figure>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <figure>
-                    <img src="images/accountant.jpg">
-                    <figcaption>Accountant</figcaption>
-                    <figcaption>Rs.799</figcaption>         
-                    <p><a href="orderbook.html"><button>Buy Now</button></a></p>
-
-                </figure>
-            </td>
-
-        </tr>
-
-    </table>
-<script src="js/script.js"></script>
+    <script src="js/script.js"></script>
 </body>
-
 </html>

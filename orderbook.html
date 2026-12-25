@@ -1,6 +1,10 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Order Book - Book Haven</title>
 
     <style>
@@ -18,23 +22,24 @@
         }
 
         section {
-            max-width: 600px;
+            max-width: 650px;
             margin: 30px auto;
             background: white;
             padding: 35px;
             border-radius: 15px;
-            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+            box-shadow: 0 8px 25px rgba(0,0,0,.15);
         }
 
         h2 {
             text-align: center;
             color: #6d4c41;
-            margin-bottom: 30px;
+            margin-bottom: 25px;
             font-size: 28px;
         }
 
-        form {
-            width: 100%;
+        h3 {
+            color: #6d4c41;
+            margin: 20px 0 12px;
         }
 
         label {
@@ -54,15 +59,12 @@
             border: 1px solid #bca89f;
             border-radius: 7px;
             font-size: 15px;
-            outline: none;
             background: #fffaf5;
         }
 
-        input:focus,
-        select:focus,
-        textarea:focus {
+        input:focus, select:focus, textarea:focus {
+            outline: none;
             border-color: #795548;
-            box-shadow: 0 0 5px rgba(121, 85, 72, 0.3);
         }
 
         textarea {
@@ -70,9 +72,8 @@
             resize: vertical;
         }
 
-        input[type="radio"] {
-            margin-left: 5px;
-            margin-right: 5px;
+        .radio-option {
+            margin: 8px 5px;
             accent-color: #795548;
         }
 
@@ -84,7 +85,7 @@
             font-size: 15px;
             font-weight: bold;
             cursor: pointer;
-            margin-top: 10px;
+            margin-top: 15px;
             margin-right: 10px;
         }
 
@@ -93,27 +94,34 @@
             color: white;
         }
 
-        input[type="submit"]:hover {
-            background: #5d4037;
-        }
-
         input[type="reset"] {
             background: #ddd;
             color: #333;
         }
 
-        input[type="reset"]:hover {
-            background: #bbb;
+        .summary {
+            background: #fffaf5;
+            padding: 18px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            line-height: 2;
+        }
+
+        .summary p {
+            border-bottom: 1px solid #ddd;
+        }
+
+        .summary a {
+            color: #795548;
         }
 
         hr {
-            margin-top: 30px;
+            margin: 25px 0;
             border: none;
             border-top: 1px solid #ddd;
         }
 
-        /* Mobile Responsive */
-        @media (max-width: 600px) {
+        @media(max-width:600px) {
             body {
                 padding: 15px;
             }
@@ -124,7 +132,6 @@
 
             label {
                 width: 100%;
-                margin-bottom: 5px;
             }
 
             input[type="text"],
@@ -134,81 +141,91 @@
             textarea {
                 width: 100%;
             }
-
-            input[type="radio"] {
-                margin-left: 0;
-            }
         }
     </style>
 </head>
 
 <body>
 
-    <section>
+<section>
 
-        <h2>🛒 ORDER BOOK</h2>
+    <h2>🛒 ORDER BOOK</h2>
 
-        <form>
+    <h3>Order Summary</h3>
 
-            <label>Full Name:</label>
-            <input type="text" name="name" required>
+    <div class="summary">
+        <div id="orderSummary"></div>
+        <strong>Total: Rs.<span id="orderTotal">0</span></strong>
+        <p><a href="cart.html">Edit Cart</a></p>
+    </div>
 
-            <br><br>
+    <form id="orderForm">
 
-            <label>Email:</label>
-            <input type="email" name="email" required>
+        <label>Full Name:</label>
+        <input type="text" id="customerName" name="name" required>
 
-            <br><br>
+        <br><br>
 
-            <label>Select Book:</label>
-            <select name="book" required>
-                <option value="">Select a Book</option>
-                <option>C++ Basics</option>
-                <option>Python</option>
-                <option>HTML and CSS</option>
-                <option>Atomic Habits</option>
-                <option>Biology</option>
-                <option>Physics</option>
-                <option>Chemistry</option>
-                <option> C </option>
-                <option>Accountant</option>
-                <option>Statistics</option>
-            </select>
+        <label>Email:</label>
+        <input type="email" id="email" name="email" required>
 
-            <br><br>
+        <br><br>
 
-            <label>Quantity:</label>
-            <input type="number" name="Quantity" min="1" required>
+        <label>Select Book:</label>
+        <select name="book" id="bookSelect">
+            <option value="">Select a Book</option>
+            <option>C++ Basics</option>
+            <option>Python</option>
+            <option>HTML and CSS</option>
+            <option>Atomic Habits</option>
+            <option>Biology</option>
+            <option>Physics</option>
+            <option>Chemistry</option>
+            <option>C</option>
+            <option>Accountant</option>
+            <option>Statistics</option>
+        </select>
 
-            <br><br>
+        <br><br>
 
-            <label>Address:</label>
-            <textarea name="Address" rows="3"
-                placeholder="Write your Address" required></textarea>
+        <label>Quantity:</label>
+        <input type="number" id="quantity" name="Quantity" min="1">
 
-            <br><br>
+        <br><br>
 
-            <label>Payment:</label>
+        <label>Address:</label>
+        <textarea id="address" name="Address" rows="3"
+            placeholder="Write your Address" required></textarea>
 
-            <input type="radio" name="payment" value="cash" required>
-            Cash
+        <br><br>
 
-            <input type="radio" name="payment" value="upi">
-            UPI
+        <label>Payment:</label>
 
-            <input type="radio" name="payment" value="card">
-            Card
+        <input class="radio-option" type="radio"
+            name="payment" value="Cash" required> Cash
 
-            <br><br>
+        <input class="radio-option" type="radio"
+            name="payment" value="UPI"> UPI
 
-            <input type="submit" value="Place Order" > 
-            <input type="reset" value="Reset">
+        <input class="radio-option" type="radio"
+            name="payment" value="Card"> Card
 
-        </form>
+        <br><br>
 
-        <hr>
+        <input type="submit" value="Place Order">
+        <input type="reset" value="Reset">
 
-    </section>
+    </form>
+
+    <hr>
+
+    <p style="text-align:center">
+        <a href="book.html">Continue Shopping</a>
+    </p>
+
+</section>
+
 <script src="js/script.js"></script>
+
 </body>
 </html>

@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cart - Book Haven</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5efe6;
+            color: #3e2723;
+            padding: 25px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #6d4c41;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 30px auto;
+        }
+
+        .cart-item {
+            background: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,.1);
+        }
+
+        .cart-item h3 {
+            margin-top: 0;
+            color: #6d4c41;
+        }
+
+        button {
+            padding: 9px 15px;
+            margin: 5px;
+            border: none;
+            border-radius: 6px;
+            background: #795548;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #4e342e;
+        }
+
+        .total {
+            background: white;
+            padding: 20px;
+            text-align: right;
+            font-size: 22px;
+            font-weight: bold;
+            border-radius: 10px;
+        }
+
+        .actions {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        a {
+            color: #795548;
+            font-weight: bold;
+        }
+
+        .empty {
+            background: white;
+            padding: 35px;
+            text-align: center;
+            border-radius: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🛒 My Shopping Cart</h1>
+
+    <div class="container">
+
+        <div id="cartItems"></div>
+
+        <div class="total">
+            Total: Rs.<span id="totalAmount">0</span>
+        </div>
+
+        <div class="actions">
+
+            <button onclick="clearCart()">Clear Cart</button>
+
+            <button onclick="goToCheckout()">
+                Proceed to Order
+            </button>
+
+            <p>
+                <a href="book.html">Continue Shopping</a>
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
