@@ -1,49 +1,88 @@
+
 # 📚 Book Haven – Online Book Store
 
-A simple and responsive online book store website built using HTML, CSS, and JavaScript.
+A simple, responsive, and user-friendly online bookstore website built using HTML, CSS, and JavaScript.
 
 ## 🌐 Live Demo
-https://m4027783-pixel.github.io/Book-Haven/
+
+[Visit Book Haven](https://m4027783-pixel.github.io/Book-Haven/)
 
 ## ✨ Features
-- Home page with attractive layout
-- Book categories and featured books
+
+- Attractive home page layout
+- Featured books and book categories
 - Best-selling books section
 - Book ordering page
 - Add to Cart functionality
-- Cart count saved using LocalStorage
-- Customer reviews and newsletter section
+- Shopping cart with book names and prices
+- Increase and decrease book quantities
+- Remove items from cart
+- Automatic total price calculation
+- Cart data saved using LocalStorage
+- Checkout form with customer details
+- Responsive user interface
 
 ## 🛠️ Technologies Used
+
 - HTML5
 - CSS3
 - JavaScript
-- LocalStorage
+- Browser LocalStorage
 
 ## 📂 Project Structure
+
 ```text
 Book-Haven/
+│
 ├── index.html
 ├── book.html
+├── cart.html
 ├── orderbook.html
+│
 ├── css/
 │   └── stylebook.css
+│
 ├── js/
 │   └── script.js
+│
 ├── images/
+│
 └── README.md
 ```
 
 ## 🚀 Run Locally
+
 1. Clone this repository:
-   `git clone https://github.com/m4027783-pixel/Book-Haven.git`
-2. Open the project folder.
+
+   ```bash
+   git clone https://github.com/m4027783-pixel/Book-Haven.git
+   ```
+
+2. Open the project folder in VS Code.
+
 3. Open `index.html` in your browser or use VS Code Live Server.
 
-## 👨‍💻 Author
-Mohammad Sameer
+## 🛒 How It Works
 
-GitHub: https://github.com/m4027783-pixel
+1. Browse the available books.
+2. Add books to your shopping cart.
+3. Manage quantities or remove books.
+4. View the automatically calculated total.
+5. Proceed to checkout.
+6. Enter customer details and submit the demo order.
+
+## 👨‍💻 Author
+
+**Mohammad Sameer**
+
+- GitHub: [m4027783-pixel](https://github.com/m4027783-pixel)
 
 ## 📌 Note
-This project is a frontend demonstration. Order confirmation is currently a demo and is not connected to a backend or database.
+
+This is a frontend demonstration project.
+
+Cart information is stored in browser LocalStorage. Order confirmation is currently a demo and is not connected to a real backend, database, or payment gateway.
+
+---
+
+⭐ If you like this project, consider giving it a star!
